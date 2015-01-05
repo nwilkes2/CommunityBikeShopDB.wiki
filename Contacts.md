@@ -1,0 +1,1 @@
+Contacts are individuals in the system.
